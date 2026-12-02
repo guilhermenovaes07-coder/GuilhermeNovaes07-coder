@@ -105,6 +105,27 @@ Plataforma de engajamento sustentável com um avatar inteligente que acompanha o
 
 <br/>
 
+### 🚦 Fila Zero — o "Waze das filas públicas"
+*FIAP Global Solution 2026/2 · Grupo Dome*
+
+Plataforma de agendamento inteligente para unidades de atendimento público, no estilo Poupatempo. O cidadão escolhe o serviço, vê a espera prevista por IA e agenda um horário com vaga; o atendente usa um painel para chamar a fila e registrar atendimento ou falta.
+
+- 🎯 **Objetivo:** reduzir filas e faltas sem aviso em serviços públicos presenciais, alinhado aos ODS 9, 10 e 11.
+- 🐍 **Minha parte:** Painel do Atendente em Python (terminal) com fila do dia, registro de atendimento ou falta e relatórios de taxa de falta, espera média e risco de falta, com persistência em JSON. Também contribuí com o modelo de negócio B2G: backlog no Trello, casos de uso, precificação, ROI e SLA.
+- 🏗️ **Arquitetura do grupo:** front-end em React, Vite, TypeScript e Tailwind CSS (Vercel), API em Java com Spring Boot e JDBC sobre Oracle (Docker e Render), e IA com Flask e scikit-learn para prever espera e risco de falta.
+- 🔗 **Links:** [site publicado](https://gs-fila-zero-front.vercel.app) · [backlog no Trello](https://trello.com/b/76zYMi2Z/fila-zero-backlog-do-produto-gs-2026-2)
+
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00ff41)
+![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=00ff41)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-000000?style=for-the-badge&logo=springboot&logoColor=00ff41)
+![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=00ff41)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=00ff41)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=00ff41)
+![Oracle](https://img.shields.io/badge/Oracle-000000?style=for-the-badge&logo=oracle&logoColor=00ff41)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=00ff41)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=00ff41)
+![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=00ff41)
+
 <img src="assets/h-complementos.svg" alt="complementos --sei" width="100%"/>
 
 <p>
@@ -114,6 +135,10 @@ Plataforma de engajamento sustentável com um avatar inteligente que acompanha o
   <img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=00ff41" alt="Vite" />
   <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=00ff41" alt="Node.js" />
   <img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=00ff41" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=00ff41" alt="Flask" />
+  <img src="https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=00ff41" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=00ff41" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="Docker" />
   <img src="https://img.shields.io/badge/REST_API-000000?style=for-the-badge&logo=swagger&logoColor=00ff41" alt="REST API" />
   <img src="https://img.shields.io/badge/APIs-000000?style=for-the-badge&logo=fastapi&logoColor=00ff41" alt="Desenvolvimento de APIs" />
   <img src="https://img.shields.io/badge/Manipula%C3%A7%C3%A3o_de_Dados-000000?style=for-the-badge&logo=pandas&logoColor=00ff41" alt="Manipulação de Dados" />
